@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "pair_id": "pair_000032",
+  "frame_token": 172,
+  "requested_at_utc": "2026-12-06T03:11:51.224+00:00",
+  "received_at_utc": "2026-12-06T03:11:51.400+00:00",
+  "transfer_seconds": 0.17199999999866122,
+  "saved_at_utc": "2026-12-06T03:11:53.170+00:00",
+  "distance_m": 0.48,
+  "note": "s0003",
+  "left_channel": 2,
+  "right_channel": 1,
+  "raw_rgb565_sha256": "384439d86472928cde2d75dc81816189ac44c3435211061620ea77889b879cc1",
+  "files_sha256": {
+    "left.png": "29166d9e076c22353fb008ec566b4c0fa4220c88b4e66598bb9dfc43727d10d2",
+    "right.png": "dffc41f18bb43c5ef45e2f497f78ea6c5b34366671471fbeb9509ee973e628e5"
+  }
+}
